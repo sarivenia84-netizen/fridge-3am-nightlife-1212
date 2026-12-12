@@ -4,7 +4,10 @@
 FLAT CARTOON, bold black 6px outlines, LARGE shapes, thumbnail readable.
 Output: /output/entry.png — 1024x1024 PNG, <1MiB.
 """
-from PIL import Image, ImageDraw
+import os
+import sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from pilshim import Image, ImageDraw
 import math
 
 W, H = 1024, 1024
